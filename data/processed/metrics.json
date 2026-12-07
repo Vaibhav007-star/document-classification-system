@@ -1,0 +1,57 @@
+{
+  "total_documents": 2126,
+  "classes": [
+    "business",
+    "entertainment",
+    "politics",
+    "sport",
+    "tech"
+  ],
+  "class_counts": {
+    "tech": 347,
+    "business": 503,
+    "sport": 504,
+    "entertainment": 369,
+    "politics": 403
+  },
+  "accuracy": 0.9789,
+  "macro_f1": 0.9779,
+  "confusion_matrix": [
+    [
+      100,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      72,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      79,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      101,
+      0
+    ],
+    [
+      4,
+      0,
+      0,
+      0,
+      65
+    ]
+  ],
+  "vocab_size": 12000
+}
